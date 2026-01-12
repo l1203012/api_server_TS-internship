@@ -1,0 +1,32 @@
+{
+  "name": "api_server_ts-internship",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node lib/index.js",
+    "dev": "tsc --watch"
+  },
+
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/l1203012/api_server_TS-internship.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/l1203012/api_server_TS-internship/issues"
+  },
+  "homepage": "https://github.com/l1203012/api_server_TS-internship#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.0.6",
+    "typescript": "^5.9.3"
+  }
+}
