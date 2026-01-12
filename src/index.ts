@@ -55,3 +55,7 @@ exp.delete("/unitsTable/:id", (req: express.Request, res: express.Response) => {
 exp.listen(3000, () => {
   console.log(`Server running at http://localhost:3000`);
 });
+
+
+// curl -X POST http://localhost:3000/unitsTable -H "Content-Type: application/json" -d "{\"id\":4,\"name\":\"Klantenproduct 4\"}"
+
